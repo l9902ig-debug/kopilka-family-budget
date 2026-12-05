@@ -33,8 +33,8 @@ HTML, CSS, JavaScript, localStorage. Без сборки, без внешних 
 
 ## Ссылки
 
-- Код: локальная сборка в `tracker`, публикация на GitHub готовится.
-- Демо: открыть `tracker/index.html` в браузере.
+- Код: https://github.com/l9902ig-debug/kopilka-family-budget
+- Демо: https://l9902ig-debug.github.io/kopilka-family-budget/
 
 ## Цена
 

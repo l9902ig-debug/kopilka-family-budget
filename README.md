@@ -46,6 +46,7 @@ node "tools/test-expense-logic.js"
 ## Ссылки
 
 - Код: https://github.com/l9902ig-debug/kopilka-family-budget
+- Демо: https://l9902ig-debug.github.io/kopilka-family-budget/
 - Подробный кейс: [case.md](case.md)
 
 ## Цена
