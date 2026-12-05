@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Копилка">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B3757"/>
+      <stop offset="1" stop-color="#431F36"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0C765"/>
+      <stop offset="1" stop-color="#C88F22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- монетка, которая падает в прорезь -->
+  <circle cx="256" cy="92" r="30" fill="url(#coin)"/>
+
+  <!-- прорезь копилки -->
+  <rect x="158" y="140" width="196" height="26" rx="13" fill="#2C1223"/>
+
+  <!-- большая монета со знаком рубля -->
+  <circle cx="256" cy="316" r="126" fill="url(#coin)"/>
+  <circle cx="256" cy="316" r="126" fill="none" stroke="#A9741A" stroke-width="8"/>
+
+  <g fill="none" stroke="#4A2438" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M224 242 V378"/>
+    <path d="M224 242 H262 a40 40 0 0 1 0 80 H224"/>
+    <path d="M198 342 H272"/>
+    <path d="M232 342 L268 378"/>
+  </g>
+</svg>
